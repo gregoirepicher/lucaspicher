@@ -42,10 +42,10 @@ h3 { font-size: 1.3rem; font-weight: 620; line-height: 1.25; }
 .hero h1 { font-size: clamp(3rem, 7.4vw, 6.4rem); line-height: .95; }
 .hero .role { margin-top: 26px; font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 600; color: var(--accent); }
 .hero .pitch { margin-top: 10px; max-width: 46ch; font-size: clamp(1.08rem, 1.5vw, 1.22rem); color: var(--muted); line-height: 1.55; }
-/* The fade at the shoulders is part of the image; the glow behind it is drawn here. */
+/* A painting on white paper, shown whole as a framed picture with a glow behind it. */
 .portrait { position: relative; width: 100%; max-width: 480px; justify-self: end; }
 .portrait::before { content: ""; position: absolute; inset: -8%; background: radial-gradient(closest-side at 50% 50%, rgba(84, 130, 190, .72), rgba(52, 84, 128, .36) 55%, transparent); }
-.portrait img { position: relative; }
+.portrait img { position: relative; border-radius: var(--radius); }
 
 .section { padding-block: clamp(56px, 8vw, 112px); }
 .section.raised { background: var(--bg-raised); border-block: 1px solid var(--line); }
