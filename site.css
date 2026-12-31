@@ -66,6 +66,11 @@ h3 { font-size: 1.3rem; font-weight: 620; line-height: 1.25; }
 .links { display: flex; flex-wrap: wrap; gap: 2px 22px; margin-top: 8px; }
 .links a { padding-block: 4px; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(169, 198, 234, .45); text-underline-offset: .3em; }
 .links a:hover { text-decoration-color: var(--accent); }
+.contact { display: grid; gap: 18px; margin: 0; }
+.contact dt { color: var(--muted); }
+.contact dd { margin: 0; font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 600; overflow-wrap: anywhere; }
+.contact a { text-decoration: underline; text-decoration-color: rgba(169, 198, 234, .45); text-underline-offset: .3em; }
+.contact a:hover { text-decoration-color: var(--accent); }
 .foot { display: flex; justify-content: space-between; gap: 20px; padding-block: 28px; font-size: .92rem; color: var(--muted); }
 .foot a:hover { color: var(--text); }
 
@@ -87,6 +92,8 @@ h3 { font-size: 1.3rem; font-weight: 620; line-height: 1.25; }
 @media (max-width: 640px) {
     .site-bar .shell { min-height: 0; padding-block: 12px 6px; flex-wrap: wrap; gap: 0 20px; }
     .site-nav { width: 100%; justify-content: space-between; gap: 8px; }
+    .site-bar .shell { position: relative; }
+    .site-nav a:last-child { position: absolute; top: 6px; right: 0; }
     .hero, .about, .interests > li, .cv section { grid-template-columns: 1fr; }
     .portrait { order: -1; justify-self: start; width: 66%; }
     .job { grid-template-columns: 1fr; gap: 18px; }
