@@ -101,12 +101,12 @@ h3 { font-size: 1.3rem; font-weight: 620; line-height: 1.25; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 @media print {
-    @page { margin: 16mm; }
+    @page { margin: 13mm 16mm; }
     :root { color-scheme: light; --text: #111; --muted: #444; --accent: #1f3f66; --line: #ccc; }
     .site-bar, .foot, .actions, .skip { display: none; }
-    body { background: #fff; font-size: 10pt; line-height: 1.4; }
+    body { background: #fff; font-size: 9.5pt; line-height: 1.35; }
     .page { padding: 0; } .page h1 { font-size: 24pt; }
-    .cv header { padding-bottom: 10px; } .cv section { padding-block: 10px; grid-template-columns: 120px 1fr; gap: 0 18px; }
-    .cv h2, .cv h3 { font-size: 11pt; } .entry + .entry { margin-top: 8px; } .plain li + li { margin-top: 2px; }
+    .cv header { padding-bottom: 10px; } .cv section { padding-block: 7px; grid-template-columns: 120px 1fr; gap: 0 18px; }
+    .cv h2, .cv h3 { font-size: 11pt; } .entry + .entry { margin-top: 5px; } .plain li + li { margin-top: 2px; }
     .entry ul { color: #222; margin-top: 2px; } .entry { break-inside: avoid; }
 }
